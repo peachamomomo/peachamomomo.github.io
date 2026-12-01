@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>メイドインUEC | 森本 藍衣</title>
+<script src="../support.js"></script>
+<script src="../_ds/industry-ede87c06-bd1c-4000-a67b-d01afbee25f5/_ds_bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="../industry.css">
+<style>
+.featured-grid { display:flex; flex-direction:row; }
+.featured-grid > div:first-child { flex:3; min-width:0; }
+.featured-grid > div:last-child { flex:2; min-width:0; }
+@media (max-width: 840px) {
+  .featured-grid { flex-direction:column; }
+  .featured-grid > div:first-child { flex:none; width:100%; }
+  .featured-grid > div:last-child { flex:none; width:100%; }
+  .phase-grid { grid-template-columns: 1fr; }
+}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Barlow","Zen Kaku Gothic New",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:"Barlow Condensed","Zen Kaku Gothic New",sans-serif;margin:0}
+.btn{white-space:nowrap;flex-shrink:0}
+a{color:var(--color-accent-700)}
+a:hover{color:var(--color-accent-900)}
+</style>
+</helmet>
+
+<div style="min-height:100vh;background:var(--color-bg);color:var(--color-text)">
+  <header style="position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--color-bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--color-divider)">
+    <nav class="nav" style="max-width:1200px;margin:0 auto;padding:14px 24px;flex-wrap:wrap;gap:24px">
+      <a href="../index.html" class="nav-brand" style="font-family:'Barlow Condensed','Zen Kaku Gothic New',sans-serif;font-size:20px">森本 藍衣</a>
+      <a href="../index.html#work">作品一覧</a>
+    </nav>
+  </header>
+
+  <div style="max-width:960px;margin:0 auto;padding:48px 24px 88px;display:flex;flex-direction:column;gap:40px">
+
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <div style="font-size:12px;letter-spacing:.08em;color:var(--color-neutral-700)">2026.02.13 – 02.28 · サークル · 開発人数：30名以上</div>
+      <h1 style="font-size:clamp(32px,5vw,56px);line-height:1.05">メイドインUEC</h1>
+      <div style="font-size:18px;font-weight:500">オムニバス形式の数秒勝負</div>
+      <div style="font-size:12px;letter-spacing:.1em;color:var(--color-accent-800)">大学サークル</div>
+    </div>
+
+    <div style="position:relative;aspect-ratio:16/9;background:var(--color-neutral-200)">
+        <iframe src="https://www.youtube.com/embed/_ioX3hsaJpM" style="position:absolute;inset:0;width:100%;height:100%;border:none" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+
+    <div style="font-size:15px;line-height:1.9;color:var(--color-neutral-800)">ごくわずかな制限時間でプレイするミニゲームが集合した、ハイスピードアクションゲーム。</div>
+
+    <div class="blueprint" style="display:flex;flex-direction:column">
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <div style="padding:20px 24px;font-family:'Barlow Condensed','Zen Kaku Gothic New',sans-serif;font-size:18px;font-weight:600;border-bottom:1px solid var(--color-divider)">担当工程</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))">
+        <div style="padding:24px;display:flex;flex-direction:column;gap:10px;border-left:1px solid var(--color-divider);border-top:1px solid var(--color-divider)">
+              <div style="font-size:12px;letter-spacing:.08em;font-weight:600;color:var(--color-accent-800)">01 企画</div>
+              <div style="font-size:13px;line-height:1.75">大学のサークル・コミュニティで企画されたプロジェクトに参加し、その構成要素の一つであるミニゲーム「ウィンドウ」を企画しました。グループを結成しました。</div>
+            </div><div style="padding:24px;display:flex;flex-direction:column;gap:10px;border-left:1px solid var(--color-divider);border-top:1px solid var(--color-divider)">
+              <div style="font-size:12px;letter-spacing:.08em;font-weight:600;color:var(--color-accent-800)">03 実装</div>
+              <div style="font-size:13px;line-height:1.75">仕事の分割、問題の明文化、進捗の確認、運営との相談を行い、プロトタイプを作成しました。</div>
+            </div>
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px">
+      <div class="blueprint" style="padding:24px;display:flex;flex-direction:column;gap:12px">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family:'Barlow Condensed','Zen Kaku Gothic New',sans-serif;font-size:18px;font-weight:600">課題への取り組み</div>
+        <div style="font-size:14px;line-height:1.85;color:var(--color-neutral-800)">30名以上の大規模チームでの開発のため、タスクの分割と進捗管理が課題でした。グループ内での役割を明確にし、問題を言語化して共有することで、スムーズな開発を目指しました。</div>
+      </div>
+      <div class="blueprint" style="padding:24px;display:flex;flex-direction:column;gap:12px">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family:'Barlow Condensed','Zen Kaku Gothic New',sans-serif;font-size:18px;font-weight:600">アピールポイント</div>
+        <div style="font-size:14px;line-height:1.85;color:var(--color-neutral-800)">大規模チームの中で自分のミニゲームを企画・実装しきった経験です。制限時間という強い制約の中でゲームとして成立させるためのルール設計を担当しました。</div>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag tag-neutral">Unity</span><span class="tag tag-neutral">C#</span></div>
+
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a href="../index.html#work" class="btn btn-secondary" style="text-decoration:none">← トップに戻る</a>
+      <a href="https://github.com/kate1083021/made-in-UEC" target="_blank" rel="noopener" class="btn btn-secondary" style="text-decoration:none">GitHub ↗</a>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+</body>
+</html>
